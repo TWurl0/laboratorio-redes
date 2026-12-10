@@ -1,5 +1,5 @@
 # 🛡️ Laboratório 02: Hardening de Switches e Controle de Acesso
-*Segurança de Infraestrutura de Rede — Cisco CCNA 200-301*
+*Segurança de Infraestrutura de Rede*
 
 ## 📌 Visão Geral
 
@@ -309,14 +309,14 @@ A partir do PC-Admin:
 
 ```bash
 ssh -l admin 192.168.99.1
-
+```
 <img width="489" height="171" alt="image" src="https://github.com/user-attachments/assets/a72971b3-75f9-4457-b2f9-478887458a30" />
 
+```
 ssh -l admin 192.168.99.2
-
+```
 <img width="479" height="191" alt="image" src="https://github.com/user-attachments/assets/a89b4d4c-45a6-424c-9bfc-bc9ff9901c0c" />
 
-```
 
 ### 2. Bloqueio de SSH para usuários não autorizados
 
@@ -325,9 +325,10 @@ A partir do PC-User:
 ```bash
 ssh -l admin 192.168.99.1
 ssh -l admin 192.168.99.2
-<img width="434" height="272" alt="image" src="https://github.com/user-attachments/assets/27ec4ed8-394c-4a14-8dff-1f13b4d47ed3" />
 ```
-!Na tentativa de chegar até o SW-Access, os pacotes nme chegam até ele devido a lista de controle presente no roteador, por isso o resultado "remote host not reponding"
+<img width="434" height="272" alt="image" src="https://github.com/user-attachments/assets/27ec4ed8-394c-4a14-8dff-1f13b4d47ed3" />
+
+Na tentativa de chegar até o SW-Access, os pacotes nme chegam até ele devido a lista de controle presente no roteador, por isso o resultado "remote host not reponding"
 
 ### 3. Bloqueio do Telnet
 
@@ -336,10 +337,8 @@ A partir do PC-Admin:
 ```bash
 telnet 192.168.99.1
 telnet 192.168.99.2
-
-<img width="433" height="144" alt="image" src="https://github.com/user-attachments/assets/a51b68db-5201-4bb3-b029-f2c3e9f5fa7c" />
-
 ```
+<img width="433" height="144" alt="image" src="https://github.com/user-attachments/assets/a51b68db-5201-4bb3-b029-f2c3e9f5fa7c" />
 
 ### 4. Teste de violação do Port-Security
 
