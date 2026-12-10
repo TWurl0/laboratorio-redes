@@ -55,12 +55,5 @@ Os conceitos são documentados individualmente nos projetos, de acordo com as te
 **Willian Raoni**
 
 - Profissional certificado Cisco CCNA (200-301), com interesse em infraestrutura e segurança da informação.
-- Certificação em eJPT - em andamento
-- Cursando Penetration Tester via TryHackMe/HackTheBox
-
 - **GitHub:** [TWurl0](https://github.com/TWurl0)
 - **LinkedIn:** [Perfil profissional](www.linkedin.com/in/willian-raoni-santos-nunes-3aa0ba350)
-
----
-
-*Nota:* O objetivo foi ser o mais organizado e direto ao ponto que eu consigo no momento, espero não ter deixado nada confuso durante o processo, em caso de ideias ou possíveis erros avistados, comente! estou sempre buscando a melhora :)

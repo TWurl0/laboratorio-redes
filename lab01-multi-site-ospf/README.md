@@ -3,8 +3,6 @@ _Lab01-infra-corporativo_
 
 - Foi simulado uma estrutura de uma empresa e sua filial, em cenários reais a estrutura seria mais complexa e compostas por equipamentos como firewalls, talvez sistemas de telefonia (vinculados a rede), entre outras coisas, mas para simplificar o aprendizado e torna-lo mais abrangente foi feito dessa forma mais simples.
 
-*NOTA:*Dois arquivos estão sendo disponibilizados, um corretamente configurado e outro somente com as configuraçẽos básicas. Se caso tenha interesse aplique os conceitos na sua própria maquina! é só seguir os passos abaixo.
-
 ## 🎯 Objetivos Técnicos
 O objetivo deste laboratório é projetar e configurar uma infraestrutura de rede funcional que garanta:
 - Redundância/Spanning Tree (STP) básica para evitar loops em links redundantes.
@@ -87,7 +85,7 @@ interface FastEthernet0/1
 
 interface GigabitEthernet0/1
  switchport mode access
- seitchport access allowed vlan 30
+ switchport access vlan 30
 ```
 
 ### 2. Configuração de Trunking e Inter-VLAN (R1-HQ e SW-HQ)
@@ -148,13 +146,44 @@ ip route 0.0.0.0 0.0.0.0 200.100.10.1
 ```
 
 ## ✅ Testes e Validação
+
 - [x] Conectividade Local e Remota: `ping` bem-sucedido entre estações da VLAN 10 (Vendas) e VLAN 30 (Filial).
+
+```Cisco CLI
+! Teste de conectividade entre maquina
+ping 192.168.30.100
+```
+<img width="1297" height="766" alt="image" src="https://github.com/user-attachments/assets/a7d20d1c-2102-4b5f-901b-b86c7d5b568a" />
 
 - [x] Concessão de IP Dinâmico: Verificação do recebimento de IP via DHCP nos clientes da VLAN 10 a partir do servidor localizado na VLAN 20.
 
+```Cisco CLI
+! Teste de concessão de IP Dinâmico
+ipconfig /release
+ipconfig /renew
+! Verificação
+ipconfig
+```
+<img width="1305" height="776" alt="image" src="https://github.com/user-attachments/assets/c995bb37-804a-4213-a129-3ffc90963cad" />
+
 - [x] Tabela de Roteamento: Checagem da tabela via `show ip route ospf` confirmando o aprendizado das rotas remotas.
 
+```Cisco CLI
+! Verificação de conectividade OSPF (R1-HQ)
+show ip route
+```
+<img width="1305" height="776" alt="image" src="https://github.com/user-attachments/assets/dde2897c-1926-4405-8012-3ac6cf03766b" />
+
 - [x] NAT Operacional: Validação da tradução de endereços via `show ip nat translations` durante acessos à Internet simulada.
+
+```Cisco CLI
+! Simulando uma conexão constante com uma página web com ping em cada departamento
+ping -n 30 200.100.20.10
+! Conferencia das traduções com NAT
+show ip nat translations
+```
+<img width="1305" height="776" alt="image" src="https://github.com/user-attachments/assets/eda5085b-1334-4a10-b946-a253f0aff7da" />
+<img width="595" height="106" alt="image" src="https://github.com/user-attachments/assets/4eec323d-7548-463b-a3cc-21509e2e720a" />
 
 
 ## 🛠️ Problemas e Soluções
