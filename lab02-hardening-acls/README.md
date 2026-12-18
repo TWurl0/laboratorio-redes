@@ -328,7 +328,7 @@ ssh -l admin 192.168.99.2
 ```
 <img width="434" height="272" alt="image" src="https://github.com/user-attachments/assets/27ec4ed8-394c-4a14-8dff-1f13b4d47ed3" />
 
-Na tentativa de chegar até o SW-Access, os pacotes nme chegam até ele devido a lista de controle presente no roteador, por isso o resultado "remote host not reponding"
+Na tentativa de chegar até o SW-Access, os pacotes nem chegam até ele devido a lista de controle presente no roteador, por isso o resultado "remote host not reponding"
 
 ### 3. Bloqueio do Telnet
 
