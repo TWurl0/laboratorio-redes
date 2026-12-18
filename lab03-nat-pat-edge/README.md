@@ -165,10 +165,10 @@ write memory
 show vlan brief
 show interfaces trunk
 show interfaces status
-´´´
+```
 <img width="615" height="795" alt="image" src="https://github.com/user-attachments/assets/e62d3005-7add-43b8-92cf-e9c38f13c3a4" />
 
-´´´
+```
 show spanning-tree
 ```
 <img width="615" height="689" alt="image" src="https://github.com/user-attachments/assets/0a7fbef6-9bc4-499f-82cf-7c67fed0526f" />
@@ -490,7 +490,7 @@ Em `Desktop > IP Configuration`, configurar:
 
 | Parâmetro | Valor |
 |---|---|
-	| IP Address | 198.51.100.10 |
+| IP Address | 198.51.100.10 |
 | Subnet Mask | 255.255.255.0 |
 | Default Gateway | 198.51.100.1 |
 | DNS Server | Não necessário para os testes por IP |
